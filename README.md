@@ -21,8 +21,6 @@ Final Year Project · BEE · NUST SEECS, Islamabad · 2026
 
 > 📺 **[Watch the project demo](https://drive.google.com/file/d/14eiwL2SGwJvmuHE9tH3cVEZ9ivPT8v9L/view?usp=sharing)**
 
-*(Replace the link above with your YouTube / Google Drive link.)*
-
 <div align="center">
 
 ![Ababeel IntelliSwarm Poster](media/poster.png)
