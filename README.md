@@ -19,7 +19,7 @@ Final Year Project · BEE · NUST SEECS, Islamabad · 2026
 
 ## 🎥 Demo Video
 
-> 📺 **[Watch the project demo](YOUR_VIDEO_LINK_HERE)**
+> 📺 **[Watch the project demo]((https://drive.google.com/file/d/14eiwL2SGwJvmuHE9tH3cVEZ9ivPT8v9L/view?usp=sharing))**
 
 *(Replace the link above with your YouTube / Google Drive link.)*
 
