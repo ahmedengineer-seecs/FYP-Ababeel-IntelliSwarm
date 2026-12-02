@@ -19,7 +19,7 @@ Final Year Project · BEE · NUST SEECS, Islamabad · 2026
 
 ## 🎥 Demo Video
 
-> 📺 **[Watch the project demo]((https://drive.google.com/file/d/14eiwL2SGwJvmuHE9tH3cVEZ9ivPT8v9L/view?usp=sharing))**
+> 📺 **[Watch the project demo](https://drive.google.com/file/d/14eiwL2SGwJvmuHE9tH3cVEZ9ivPT8v9L/view?usp=sharing)**
 
 *(Replace the link above with your YouTube / Google Drive link.)*
 
@@ -159,10 +159,10 @@ python src/swarm/mav.py
 ```
 
 ## 👥 Team
-
-- Sudais Akbar Khan
-- Muhammad Atif
 - [Ahmed Hussain](https://github.com/ahmedengineer-seecs)
+- Muhammad Atif
+- Sudais Akbar Khan
+
 
 **Advisor:** Dr. Sadiq Amin · **Co-Advisor:** Dr. Salman Ghafoor
 School of Electrical Engineering and Computer Science (SEECS), NUST, Islamabad
